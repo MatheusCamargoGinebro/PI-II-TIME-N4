@@ -4,7 +4,7 @@
 ![Backend](https://img.shields.io/badge/Backend-TypeScript-blue?style=for-the-badge&logo=typescript&logoColor=white)
 ![Database](https://img.shields.io/badge/Database-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Frontend](https://img.shields.io/badge/Frontend-HTML%2F%20CSS%2F%20JS-orange?style=for-the-badge&logo=htmx&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Em%20Desenvolvimento-yellow?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Ok-green?style=for-the-badge)
 
 ## TaskOps
 
